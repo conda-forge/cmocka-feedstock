@@ -1,5 +1,7 @@
 c_compiler:
-- vs2022
+- vs
+c_compiler_version:
+- '2022'
 c_stdlib:
 - vs
 channel_sources:
@@ -7,6 +9,6 @@ channel_sources:
 channel_targets:
 - conda-forge main
 cmocka:
-- 2.0.0
+- 2.0.1
 target_platform:
 - win-64
