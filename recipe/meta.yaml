@@ -1,6 +1,6 @@
-{% set version = "2.0.3" %}
+{% set version = "2.0.4" %}
 {% set version_major_minor = ".".join(version.split('.')[:2]) %}
-{% set so_version = "1.0.3" %}
+{% set so_version = "1.0.4" %}
 
 package:
   name: cmocka
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://cmocka.org/files/{{ version_major_minor }}/cmocka-{{ version }}.tar.xz
-  sha256: 8523d5b48d86d1e92985bc8ce3687196865a6e3fe38be92dc8c96bde9c4e421a
+  sha256: 3791c0dbdb3f685a6f199c1f80b75a02b3eb5f43c807163eb7e684f2342a6565
 
 build:
   number: 0
