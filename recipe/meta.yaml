@@ -1,6 +1,5 @@
 {% set version = "2.0.5" %}
 {% set version_major_minor = ".".join(version.split('.')[:2]) %}
-{% set so_version = "1.0.4" %}
 
 package:
   name: cmocka
@@ -29,8 +28,8 @@ requirements:
 test:
   commands:
     - test -f $PREFIX/lib/libcmocka${SHLIB_EXT}  # [unix]
-    - test -f $PREFIX/lib/libcmocka${SHLIB_EXT}.{{ so_version }}  # [linux]
-    - test -f $PREFIX/lib/libcmocka.{{ so_version }}${SHLIB_EXT}  # [osx]
+    - test -f $PREFIX/lib/libcmocka${SHLIB_EXT}.0  # [linux]
+    - test -f $PREFIX/lib/libcmocka.0${SHLIB_EXT}  # [osx]
     - test -f $PREFIX/include/cmocka.h      # [unix]
     - if not exist %LIBRARY_BIN%\\cmocka.dll exit 1   # [win]
     - if not exist %LIBRARY_LIB%\\cmocka.lib exit 1   # [win]
