@@ -15,7 +15,7 @@ build:
     # No correlation between library name and
     # so names
     # https://gitlab.com/cmocka/cmocka/-/issues/43
-    - {{ pin_subpackage("cmocka", max_pin='x.x.x') }}
+    - {{ pin_subpackage("cmocka", max_pin='x.x') }}
 
 requirements:
   build:
